@@ -26,7 +26,7 @@ export const Realisations = () => {
           </div>
         </FadeInUp>
 
-        <StaggerContainer className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <StaggerContainer className="grid md:grid-cols-2 gap-6">
           {dict.realisations.items.map((item) => (
             <StaggerItem key={item.slug}>
               <motion.article

@@ -18,7 +18,7 @@ export const en: Dictionary = {
     ],
     ogTitle: `${SITE.name} — Custom websites in Limoges`,
     ogDescription:
-      'Custom websites, apps and AI agents in Limoges. From the idea through to launch. First month of maintenance included.',
+      'Custom websites, apps and AI agents in Limoges. From the idea through to launch. 3 weeks of maintenance included.',
   },
   nav: {
     cta: 'Free diagnosis',
@@ -108,28 +108,28 @@ export const en: Dictionary = {
           description: 'We find where you lose customers or money.',
         },
         {
-          name: 'Express',
-          price: 'From €490',
-          market: '€800 to €3,000',
-          detail: 'Live in one week, fixed price',
-          description: 'A first tool from the system, solving one clear problem.',
+          name: 'Website',
+          price: 'From €790',
+          market: '',
+          detail: 'Live in 5 to 15 days, fixed price',
+          description: 'One, three or five custom-coded pages, with options for your business.',
         },
         {
           name: 'Custom',
           price: 'Quoted, in stages',
-          market: '€10,000 to €40,000',
+          market: '',
           detail: '2 to 10 weeks',
           description: 'Several connected tools, or a platform. Demo before you sign.',
         },
         {
-          name: 'Care',
-          price: 'From €49 / month',
-          market: '€80 to €200 / month',
-          detail: 'First month free',
-          description: 'Hosting, security, small changes. No commitment.',
+          name: 'Maintenance',
+          price: '€49 / month',
+          market: '',
+          detail: 'First 3 weeks free',
+          description: 'Site monitored and up to date, minor changes included. No commitment.',
         },
       ],
-      ownership: 'You own the code, the domain name and the data. No leasing, no hidden subscription.',
+      ownership: 'You own the site and your data. Hosting and the domain name are third-party services, opened in your name.',
       cta: 'Book my free diagnosis',
     },
   },
@@ -155,7 +155,7 @@ export const en: Dictionary = {
           'Custom website design: showcase, online booking and payment, built to be found on Google. From the idea through to launch.',
         body: [
           'Your website should do more than present your activity: it should bring visitors to write to you, book or pay, without friction.',
-          'We frame the journey, then build it for you — admin, several languages, search — and put it online. The first month of maintenance is included.',
+          'We frame the journey, then build it for you — admin, several languages, search — and put it online. The first 3 weeks of maintenance are free.',
         ],
         sections: [
           {
@@ -174,7 +174,7 @@ export const en: Dictionary = {
           {
             title: 'How it happens',
             paragraphs: [
-              'We frame the journey together, build it, and put it online. You talk to the person who develops it. The first month of maintenance is included.',
+              'We frame the journey together, build it, and put it online. You talk to the person who develops it. The first 3 weeks of maintenance are free.',
             ],
           },
         ],
@@ -388,6 +388,39 @@ export const en: Dictionary = {
     similarBody: 'Let’s talk about your project and build the right solution.',
     related: 'This kind of solution',
     items: [
+      {
+        slug: 'icc-limoges',
+        title: 'ICC Limoges',
+        headline: 'A business app to run a church',
+        seoDescription:
+          'Management app for the ICC Limoges church: attendance, prayer schedule, automatic weekly reports and dashboards by role. A Flow project.',
+        relatedService: 'application-web',
+        description:
+          'Attendance, prayer schedule, member follow-up and automatically calculated reports, with a dedicated space for each role.',
+        image: '/icc-limoges.png',
+        alt: 'Analytics dashboard of the ICC Limoges app',
+        tags: ['Business app', 'Dashboards', 'Role management', 'Automation', 'QR code'],
+        siteLink: 'https://icc-pf4q.onrender.com/',
+        githubLink: '',
+        problem:
+          'Every week, a small team chased the leaders for their figures, then copied everything by hand to produce the reports.',
+        objectives: [
+          'Let everyone enter their own data',
+          'Calculate reports automatically, with no copying errors',
+          'Give each leader a clear view of their activity',
+        ],
+        solution:
+          'A web app with a space for each role: pastor, statistics team, family leaders, welcome team and members. Figures are entered at the source and reports calculate themselves.',
+        features: [
+          'Service attendance and QR code scanning',
+          'Shared calendar and prayer schedule',
+          'Member directory',
+          'Automatic weekly and monthly reports',
+          'Analytics and dashboards',
+        ],
+        result:
+          'The team supervises and approves instead of copying, and reports are calculated by code, the same way every time.',
+      },
       {
         slug: 'objectif-tcf',
         title: 'Objectif TCF',
@@ -645,7 +678,7 @@ export const en: Dictionary = {
         title: 'Online booking and payment',
         h1: 'A website with online booking and payment',
         seoDescription:
-          'A website that takes bookings and payments, without an email back-and-forth. A mobile journey, secure payment, and the first month of maintenance included.',
+          'A website that takes bookings and payments, without an email back-and-forth. A mobile journey, secure payment, and 3 weeks of maintenance included.',
         intro:
           'Your customers want to book and pay when they think of it, not after an email thread. The website becomes the journey, from the choice through to payment.',
         related: ['site-web'],
@@ -726,7 +759,7 @@ export const en: Dictionary = {
             title: 'What we keep, what we change',
             paragraphs: [
               'We start from your activity today: what the visitor must understand, and the action they must be able to take. Search is carried into the titles and the structure, so you do not disappear from Google at the switch.',
-              'You talk to the person who builds the new website. The first month of maintenance is included after launch.',
+              'You talk to the person who builds the new website. The first 3 weeks of maintenance are free after launch.',
             ],
           },
         ],
@@ -781,7 +814,7 @@ export const en: Dictionary = {
         title: 'Limoges',
         h1: 'Custom website design in Limoges',
         seoDescription:
-          'Custom websites, business apps and AI agents in Limoges. Adams, an engineer based in Haute-Vienne, designs the solution and puts it online. First month of maintenance included.',
+          'Custom websites, business apps and AI agents in Limoges. Adams, an engineer based in Haute-Vienne, designs the solution and puts it online. 3 weeks of maintenance included.',
         intro:
           'Flow is in Limoges. For a business in Haute-Vienne that needs to be found, wants to take bookings, or still runs its work through email and spreadsheets.',
         related: ['site-web', 'application-web', 'agents-ia'],
@@ -797,7 +830,7 @@ export const en: Dictionary = {
             title: 'What we build locally',
             paragraphs: [
               'A website, a business app, a platform, or an AI agent connected to your tools. Nothing is imposed when the way you work does not fit a template.',
-              'Adams is based in Limoges. We can meet to frame the need, then the project moves forward with the person who builds it, through to launch. The first month of maintenance is included.',
+              'Adams is based in Limoges. We can meet to frame the need, then the project moves forward with the person who builds it, through to launch. The first 3 weeks of maintenance are free.',
             ],
           },
           {
@@ -825,7 +858,7 @@ export const en: Dictionary = {
       },
       {
         q: 'How much does a project cost?',
-        a: 'Everything starts with a free diagnosis. An Express option, which solves one specific problem at a fixed price, costs €490 to €990 and is ready in one week. A custom project is quoted in stages after the diagnosis, with a demo before you sign. Ongoing care (hosting, security, fixes, small changes) starts at €49 per month, with the first month free. You own what is built: if you stop the care plan, we hand everything over to you.',
+        a: 'Everything starts with a free diagnosis. A custom-coded website costs €790 for one page, €1,290 for three pages and €1,890 for five pages, at a fixed price. A larger project is quoted in stages after the diagnosis, with a demo before you sign. After launch, the first 3 weeks of maintenance are free, then it costs €49 per month, no commitment: the site stays up and running and minor changes are included. Hosting and the domain name are third-party services, opened in your name. You own what is built.',
       },
       {
         q: 'How much does an AI agent cost?',
@@ -857,7 +890,7 @@ export const en: Dictionary = {
       },
       {
         q: 'Is there maintenance after launch?',
-        a: 'The first month of maintenance is included. The solution is then built to evolve with your activity.',
+        a: 'The first 3 weeks of maintenance are free. The solution is then built to evolve with your activity.',
       },
       {
         q: 'How do we start?',

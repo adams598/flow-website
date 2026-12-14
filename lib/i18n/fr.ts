@@ -23,7 +23,7 @@ export const fr = {
     ],
     ogTitle: `${SITE.name} — Sites sur mesure à Limoges`,
     ogDescription:
-      'Sites, applications et agents IA sur mesure à Limoges. De l’idée à la mise en ligne. Premier mois de maintenance offert.',
+      'Sites, applications et agents IA sur mesure à Limoges. De l’idée à la mise en ligne. 3 semaines de maintenance offertes.',
   },
   nav: {
     cta: 'Diagnostic offert',
@@ -113,29 +113,29 @@ export const fr = {
           description: 'On repère où vous perdez des clients ou de l’argent.',
         },
         {
-          name: 'Express',
-          price: 'Dès 490 €',
-          market: '800 à 3 000 €',
-          detail: 'En ligne en une semaine, à prix fixe',
-          description: 'Un premier outil du système, qui règle un problème précis.',
+          name: 'Site internet',
+          price: 'Dès 790 €',
+          market: '',
+          detail: 'En ligne en 5 à 15 jours, à prix fixe',
+          description: 'Une, trois ou cinq pages codées sur mesure, avec des options selon votre activité.',
         },
         {
           name: 'Sur mesure',
           price: 'Sur devis, par lots',
-          market: '10 000 à 40 000 €',
+          market: '',
           detail: '2 à 10 semaines',
           description: 'Plusieurs outils reliés, ou une plateforme. Démo avant de signer.',
         },
         {
-          name: 'Suivi',
-          price: 'Dès 49 € / mois',
-          market: '80 à 200 € / mois',
-          detail: 'Premier mois offert',
-          description: 'Hébergement, sécurité, petites évolutions. Sans engagement.',
+          name: 'Maintenance',
+          price: '49 € / mois',
+          market: '',
+          detail: '3 premières semaines offertes',
+          description: 'Site surveillé et à jour, modifications mineures comprises. Sans engagement.',
         },
       ],
       ownership:
-        'Code, nom de domaine et données vous appartiennent. Pas de location, pas d’abonnement caché.',
+        'Le site et vos données vous appartiennent. L’hébergement et le nom de domaine sont des services tiers, ouverts à votre nom.',
       cta: 'Réserver mon diagnostic offert',
     },
   },
@@ -162,7 +162,7 @@ export const fr = {
           'Création de site internet sur mesure : vitrine, réservation et paiement en ligne, pensé pour être trouvé sur Google. De l’idée à la mise en ligne.',
         body: [
           'Votre site doit faire plus que présenter votre activité : il doit amener le visiteur à vous écrire, réserver ou payer, sans friction.',
-          'Nous cadrons le parcours, puis nous le construisons sur mesure — administration, plusieurs langues, référencement — et nous le mettons en ligne. Le premier mois de maintenance est offert.',
+          'Nous cadrons le parcours, puis nous le construisons sur mesure — administration, plusieurs langues, référencement — et nous le mettons en ligne. Les 3 premières semaines de maintenance sont offertes.',
         ],
         sections: [
           {
@@ -181,7 +181,7 @@ export const fr = {
           {
             title: 'Comment ça se passe',
             paragraphs: [
-              'On cadre le parcours ensemble, on le construit, on le met en ligne. Vous échangez avec la personne qui développe. Le premier mois de maintenance est offert.',
+              'On cadre le parcours ensemble, on le construit, on le met en ligne. Vous échangez avec la personne qui développe. Les 3 premières semaines de maintenance sont offertes.',
             ],
           },
         ],
@@ -395,6 +395,39 @@ export const fr = {
     similarBody: 'Parlons de votre projet et construisons la solution adaptée.',
     related: 'Ce type de solution',
     items: [
+      {
+        slug: 'icc-limoges',
+        title: 'ICC Limoges',
+        headline: 'Une application métier pour piloter une église',
+        seoDescription:
+          'Application de gestion pour l’église ICC Limoges : présences, planning de prière, bilans hebdomadaires automatiques et tableaux de bord par rôle. Une réalisation Flow.',
+        relatedService: 'application-web',
+        description:
+          'Présences, planning de prière, suivi des membres et bilans calculés automatiquement, avec un espace adapté à chaque rôle.',
+        image: '/icc-limoges.png',
+        alt: 'Tableau de bord des analyses de l’application ICC Limoges',
+        tags: ['Application métier', 'Tableaux de bord', 'Gestion des rôles', 'Automatisation', 'QR Code'],
+        siteLink: 'https://icc-pf4q.onrender.com/',
+        githubLink: '',
+        problem:
+          'Chaque semaine, une petite équipe relançait les responsables pour récupérer les chiffres, puis recopiait tout à la main pour produire les bilans.',
+        objectives: [
+          'Que chacun saisisse lui-même ses propres données',
+          'Calculer les bilans automatiquement, sans erreur de recopie',
+          'Donner à chaque responsable une vue claire de son activité',
+        ],
+        solution:
+          'Une application web avec un espace par rôle : pasteur, pôle statistiques, responsables de familles, accueil et membres. Les chiffres sont saisis à la source et les bilans se calculent seuls.',
+        features: [
+          'Présences au culte et scan de QR code',
+          'Calendrier et planning de prière partagés',
+          'Annuaire des membres',
+          'Bilans hebdomadaires et mensuels automatiques',
+          'Analyses et tableaux de bord',
+        ],
+        result:
+          'L’équipe supervise et valide au lieu de recopier, et les bilans sont calculés par le code, toujours de la même façon.',
+      },
       {
         slug: 'objectif-tcf',
         title: 'Objectif TCF',
@@ -655,7 +688,7 @@ export const fr = {
         title: 'Réservation et paiement en ligne',
         h1: 'Site internet avec réservation et paiement en ligne',
         seoDescription:
-          'Un site qui prend les réservations et les paiements, sans aller-retour par email. Parcours mobile, paiement sécurisé, et le premier mois de maintenance offert.',
+          'Un site qui prend les réservations et les paiements, sans aller-retour par email. Parcours mobile, paiement sécurisé, et 3 semaines de maintenance offertes.',
         intro:
           'Vos clients veulent réserver et payer quand ils y pensent, pas après un échange d’emails. Le site devient le parcours, du choix jusqu’au paiement.',
         related: ['site-web'],
@@ -736,7 +769,7 @@ export const fr = {
             title: 'Ce qu’on garde, ce qu’on change',
             paragraphs: [
               'On part de votre activité d’aujourd’hui : ce que le visiteur doit comprendre, et l’action qu’il doit pouvoir faire. Le référencement est repris dans les titres et la structure, pour ne pas disparaître de Google au moment de la bascule.',
-              'Vous échangez avec la personne qui construit le nouveau site. Le premier mois de maintenance est offert après la mise en ligne.',
+              'Vous échangez avec la personne qui construit le nouveau site. Les 3 premières semaines de maintenance sont offertes après la mise en ligne.',
             ],
           },
         ],
@@ -791,7 +824,7 @@ export const fr = {
         title: 'Limoges',
         h1: 'Création de site internet à Limoges',
         seoDescription:
-          'Création de site internet, application métier et agent IA à Limoges. Adams, ingénieur basé en Haute-Vienne, conçoit la solution et la met en ligne. Premier mois de maintenance offert.',
+          'Création de site internet, application métier et agent IA à Limoges. Adams, ingénieur basé en Haute-Vienne, conçoit la solution et la met en ligne. 3 semaines de maintenance offertes.',
         intro:
           'Flow est à Limoges. Pour une activité de la Haute-Vienne qui doit être trouvée, qui veut prendre des réservations, ou dont le travail passe encore par les mails et les tableurs.',
         related: ['site-web', 'application-web', 'agents-ia'],
@@ -807,7 +840,7 @@ export const fr = {
             title: 'Ce qu’on construit sur place',
             paragraphs: [
               'Un site, une application métier, une plateforme, ou un agent IA branché sur vos outils. Rien n’est imposé quand votre façon de travailler ne rentre pas dans un modèle.',
-              'Adams est basé à Limoges. On peut se voir pour cadrer le besoin, puis le projet avance avec la personne qui le développe, jusqu’à la mise en ligne. Le premier mois de maintenance est offert.',
+              'Adams est basé à Limoges. On peut se voir pour cadrer le besoin, puis le projet avance avec la personne qui le développe, jusqu’à la mise en ligne. Les 3 premières semaines de maintenance sont offertes.',
             ],
           },
           {
@@ -836,7 +869,7 @@ export const fr = {
       },
       {
         q: 'Combien coûte un projet ?',
-        a: 'Tout commence par un diagnostic offert. Une formule Express, qui règle un problème précis à prix fixe, coûte de 490 à 990 € et elle est prête en une semaine. Un projet sur mesure se chiffre par lots après le diagnostic, avec une démo avant de signer. Le suivi (hébergement, sécurité, corrections, petites modifications) démarre à 49 € par mois, avec le premier mois offert. Vous restez propriétaire de ce qui est construit : si vous arrêtez le suivi, nous vous remettons tout.',
+        a: 'Tout commence par un diagnostic offert. Un site codé sur mesure coûte 790 € pour une page, 1 290 € pour trois pages et 1 890 € pour cinq pages, à prix fixe. Un projet plus large se chiffre par lots après le diagnostic, avec une démo avant de signer. Après la mise en ligne, les 3 premières semaines de maintenance sont offertes, puis elle coûte 49 € par mois, sans engagement : le site reste opérationnel et les modifications mineures sont comprises. L’hébergement et le nom de domaine sont des services tiers, ouverts à votre nom. Vous restez propriétaire de ce qui est construit.',
       },
       {
         q: 'Combien coûte un agent IA ?',
@@ -868,7 +901,7 @@ export const fr = {
       },
       {
         q: 'Y a-t-il une maintenance après la mise en ligne ?',
-        a: 'Le premier mois de maintenance est offert. La solution est ensuite pensée pour évoluer avec votre activité.',
+        a: 'Les 3 premières semaines de maintenance sont offertes. La solution est ensuite pensée pour évoluer avec votre activité.',
       },
       {
         q: 'Comment démarrer ?',
