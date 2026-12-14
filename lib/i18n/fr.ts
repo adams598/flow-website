@@ -407,7 +407,7 @@ export const fr = {
         image: '/icc-limoges.png',
         alt: 'Tableau de bord des analyses de l’application ICC Limoges',
         tags: ['Application métier', 'Tableaux de bord', 'Gestion des rôles', 'Automatisation', 'QR Code'],
-        siteLink: 'https://icc-pf4q.onrender.com/',
+        siteLink: '',
         githubLink: '',
         problem:
           'Chaque semaine, une petite équipe relançait les responsables pour récupérer les chiffres, puis recopiait tout à la main pour produire les bilans.',

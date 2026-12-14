@@ -400,7 +400,7 @@ export const en: Dictionary = {
         image: '/icc-limoges.png',
         alt: 'Analytics dashboard of the ICC Limoges app',
         tags: ['Business app', 'Dashboards', 'Role management', 'Automation', 'QR code'],
-        siteLink: 'https://icc-pf4q.onrender.com/',
+        siteLink: '',
         githubLink: '',
         problem:
           'Every week, a small team chased the leaders for their figures, then copied everything by hand to produce the reports.',
