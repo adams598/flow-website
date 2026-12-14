@@ -155,7 +155,7 @@ export const en: Dictionary = {
           'Custom website design: showcase, online booking and payment, built to be found on Google. From the idea through to launch.',
         body: [
           'Your website should do more than present your activity: it should bring visitors to write to you, book or pay, without friction.',
-          'We frame the journey, then build it for you — admin, several languages, search — and put it online. The first 3 weeks of maintenance are free.',
+          'We frame the journey, then build it for you and put it online, at a fixed price. The first 3 weeks of maintenance are free.',
         ],
         sections: [
           {
@@ -168,7 +168,16 @@ export const en: Dictionary = {
             title: 'What your website does',
             paragraphs: [
               'It presents your activity in your words, then moves the visitor forward: write, book or pay. Titles and pages are written for your customers, and so Google can understand them.',
-              'Depending on the need: an admin, several languages, booking, payment. Nothing is imposed when your activity needs more than an off-the-shelf template.',
+              'Depending on the need: several languages, booking, payment. Nothing is imposed when your activity needs more than an off-the-shelf template.',
+            ],
+          },
+          {
+            title: 'Plans and prices',
+            paragraphs: [
+              'Three fixed-price plans: Essential, €790 for one page; Showcase, €1,290 for three pages; Complete, €1,890 for five pages with a photo and video gallery.',
+              'Included in every plan: a design made for you, your photos and videos in the pages, links to your social networks, your map and opening hours, a mobile-friendly layout, a fast and secure site submitted to Google, launch and handover of every access.',
+              'Options: photo gallery for Essential and Showcase (€150), online quote request (€190), extra page (€190), online booking (€290), Google reviews (€49), online payments or donations (€590), version in another language (30% of the plan price), extra round of changes (€90).',
+              'You can change plan at any time by paying the difference. A space to publish your own news or an online shop is quoted separately.',
             ],
           },
           {
@@ -858,7 +867,7 @@ export const en: Dictionary = {
       },
       {
         q: 'How much does a project cost?',
-        a: 'Everything starts with a free diagnosis. A custom-coded website costs €790 for one page, €1,290 for three pages and €1,890 for five pages, at a fixed price. A larger project is quoted in stages after the diagnosis, with a demo before you sign. After launch, the first 3 weeks of maintenance are free, then it costs €49 per month, no commitment: the site stays up and running and minor changes are included. Hosting and the domain name are third-party services, opened in your name. You own what is built.',
+        a: 'Everything starts with a free diagnosis. A custom-coded website costs €790 for one page, €1,290 for three pages and €1,890 for five pages with a gallery, at a fixed price. Your photos, social networks, map and Google submission are included in every plan; the gallery is a €150 option for one or three pages. You can change plan later by paying the difference. A larger project is quoted in stages after the diagnosis, with a demo before you sign. After launch, the first 3 weeks of maintenance are free, then it costs €49 per month, no commitment: the site stays up and running and minor changes are included. Hosting and the domain name are third-party services, opened in your name. You own what is built.',
       },
       {
         q: 'How much does an AI agent cost?',
@@ -890,7 +899,15 @@ export const en: Dictionary = {
       },
       {
         q: 'Is there maintenance after launch?',
-        a: 'The first 3 weeks of maintenance are free. The solution is then built to evolve with your activity.',
+        a: 'The first 3 weeks of maintenance are free. After that, maintenance costs €49 per month, no commitment: we monitor the site, apply security updates, fix errors and make your minor changes. Major changes, such as a new page, are quoted separately.',
+      },
+      {
+        q: 'I don’t have texts or photos yet. Is that a problem?',
+        a: 'No. Send us your texts, even rough: we review and format them. Without photos, we use royalty-free images at no extra cost. The announced timeline starts when we receive your content.',
+      },
+      {
+        q: 'Can I edit the website myself?',
+        a: 'The site is coded, without an admin interface: that is what makes it fast and secure. Minor changes are made by us as part of maintenance. If you want to publish regularly yourself, an admin space is quoted separately.',
       },
       {
         q: 'How do we start?',

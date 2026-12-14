@@ -162,7 +162,7 @@ export const fr = {
           'Création de site internet sur mesure : vitrine, réservation et paiement en ligne, pensé pour être trouvé sur Google. De l’idée à la mise en ligne.',
         body: [
           'Votre site doit faire plus que présenter votre activité : il doit amener le visiteur à vous écrire, réserver ou payer, sans friction.',
-          'Nous cadrons le parcours, puis nous le construisons sur mesure — administration, plusieurs langues, référencement — et nous le mettons en ligne. Les 3 premières semaines de maintenance sont offertes.',
+          'Nous cadrons le parcours, puis nous le construisons sur mesure et nous le mettons en ligne, à prix fixe. Les 3 premières semaines de maintenance sont offertes.',
         ],
         sections: [
           {
@@ -175,7 +175,16 @@ export const fr = {
             title: 'Ce que votre site fait',
             paragraphs: [
               'Il présente votre activité avec vos mots, puis il fait avancer le visiteur : écrire, réserver ou payer. Les titres et les pages sont écrits pour vos clients, et pour être compris par Google.',
-              'Selon le besoin : administration, plusieurs langues, réservation, paiement. Rien n’est imposé quand votre activité demande autre chose qu’un modèle prêt à l’emploi.',
+              'Selon le besoin : plusieurs langues, réservation, paiement. Rien n’est imposé quand votre activité demande autre chose qu’un modèle prêt à l’emploi.',
+            ],
+          },
+          {
+            title: 'Formules et prix',
+            paragraphs: [
+              'Trois formules à prix fixe : Essentiel, 790 € pour une page ; Vitrine, 1 290 € pour trois pages ; Complet, 1 890 € pour cinq pages avec une galerie photos et vidéos.',
+              'Inclus dans toutes les formules : un design créé pour vous, vos photos et vidéos dans les pages, les liens vers vos réseaux sociaux, votre carte et vos horaires, un affichage adapté au téléphone, un site rapide, sécurisé et déclaré à Google, la mise en ligne et la remise de tous les accès.',
+              'En option : galerie photos pour l’Essentiel et la Vitrine (150 €), demande de devis en ligne (190 €), page supplémentaire (190 €), prise de rendez-vous en ligne (290 €), avis Google (49 €), paiement ou dons en ligne (590 €), version dans une autre langue (30 % du prix de la formule), série de retouches supplémentaire (90 €).',
+              'Vous pouvez changer de formule à tout moment en payant la différence. Un espace pour publier vous-même vos actualités ou une boutique en ligne se chiffrent sur devis.',
             ],
           },
           {
@@ -869,7 +878,7 @@ export const fr = {
       },
       {
         q: 'Combien coûte un projet ?',
-        a: 'Tout commence par un diagnostic offert. Un site codé sur mesure coûte 790 € pour une page, 1 290 € pour trois pages et 1 890 € pour cinq pages, à prix fixe. Un projet plus large se chiffre par lots après le diagnostic, avec une démo avant de signer. Après la mise en ligne, les 3 premières semaines de maintenance sont offertes, puis elle coûte 49 € par mois, sans engagement : le site reste opérationnel et les modifications mineures sont comprises. L’hébergement et le nom de domaine sont des services tiers, ouverts à votre nom. Vous restez propriétaire de ce qui est construit.',
+        a: 'Tout commence par un diagnostic offert. Un site codé sur mesure coûte 790 € pour une page, 1 290 € pour trois pages et 1 890 € pour cinq pages avec une galerie, à prix fixe. Vos photos, vos réseaux sociaux, votre carte et la déclaration à Google sont inclus dans toutes les formules ; la galerie est en option à 150 € pour une ou trois pages. Vous pouvez changer de formule plus tard en payant la différence. Un projet plus large se chiffre par lots après le diagnostic, avec une démo avant de signer. Après la mise en ligne, les 3 premières semaines de maintenance sont offertes, puis elle coûte 49 € par mois, sans engagement : le site reste opérationnel et les modifications mineures sont comprises. L’hébergement et le nom de domaine sont des services tiers, ouverts à votre nom. Vous restez propriétaire de ce qui est construit.',
       },
       {
         q: 'Combien coûte un agent IA ?',
@@ -901,7 +910,15 @@ export const fr = {
       },
       {
         q: 'Y a-t-il une maintenance après la mise en ligne ?',
-        a: 'Les 3 premières semaines de maintenance sont offertes. La solution est ensuite pensée pour évoluer avec votre activité.',
+        a: 'Les 3 premières semaines de maintenance sont offertes. Ensuite, la maintenance coûte 49 € par mois, sans engagement : nous surveillons le site, appliquons les mises à jour de sécurité, corrigeons les erreurs et faisons vos modifications mineures. Les modifications majeures, comme une nouvelle page, font l’objet d’un devis.',
+      },
+      {
+        q: 'Je n’ai pas encore de textes ni de photos. Est-ce un problème ?',
+        a: 'Non. Envoyez-nous vos textes, même bruts : nous les relisons et les mettons en forme. Sans photos, nous utilisons des images libres de droits, sans supplément. Le délai annoncé démarre à la réception de vos contenus.',
+      },
+      {
+        q: 'Puis-je modifier le site moi-même ?',
+        a: 'Le site est codé, sans interface d’administration : c’est ce qui le rend rapide et sûr. Les modifications mineures sont faites par nous, dans le cadre de la maintenance. Si vous voulez publier vous-même régulièrement, un espace d’administration se chiffre sur devis.',
       },
       {
         q: 'Comment démarrer ?',
