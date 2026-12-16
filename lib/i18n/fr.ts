@@ -23,7 +23,7 @@ export const fr = {
     ],
     ogTitle: `${SITE.name} — Sites sur mesure à Limoges`,
     ogDescription:
-      'Sites, applications et agents IA sur mesure à Limoges. De l’idée à la mise en ligne. 3 semaines de maintenance offertes.',
+      'Sites, applications et agents IA sur mesure à Limoges. De l’idée à la mise en ligne. Défauts corrigés sans frais pendant 3 mois.',
   },
   nav: {
     cta: 'Diagnostic offert',
@@ -128,14 +128,14 @@ export const fr = {
         },
         {
           name: 'Maintenance',
-          price: '49 € / mois',
+          price: '59 € / mois',
           market: '',
-          detail: '3 premières semaines offertes',
-          description: 'Site surveillé et à jour, modifications mineures comprises. Sans engagement.',
+          detail: 'ou 590 € / an, 2 mois offerts',
+          description: 'Hébergement et nom de domaine inclus, site à jour, modifications mineures comprises. Sans engagement.',
         },
       ],
       ownership:
-        'Le site et vos données vous appartiennent. L’hébergement et le nom de domaine sont des services tiers, ouverts à votre nom.',
+        'Le site, vos données et votre nom de domaine vous appartiennent. Si vous arrêtez la maintenance, nous vous transférons tout.',
       cta: 'Réserver mon diagnostic offert',
     },
   },
@@ -162,7 +162,7 @@ export const fr = {
           'Création de site internet sur mesure : vitrine, réservation et paiement en ligne, pensé pour être trouvé sur Google. De l’idée à la mise en ligne.',
         body: [
           'Votre site doit faire plus que présenter votre activité : il doit amener le visiteur à vous écrire, réserver ou payer, sans friction.',
-          'Nous cadrons le parcours, puis nous le construisons sur mesure et nous le mettons en ligne, à prix fixe. Les 3 premières semaines de maintenance sont offertes.',
+          'Nous cadrons le parcours, puis nous le construisons sur mesure et nous le mettons en ligne, à prix fixe. Défauts corrigés sans frais pendant 3 mois après la mise en ligne.',
         ],
         sections: [
           {
@@ -184,13 +184,13 @@ export const fr = {
               'Trois formules à prix fixe : Essentiel, 790 € pour une page (jusqu’à 5 sections) ; Vitrine, 1 290 € pour trois pages ; Complet, 1 890 € pour cinq pages avec une galerie photos et vidéos.',
               'Inclus dans toutes les formules : un design créé pour vous, vos photos et vidéos dans les pages, les liens vers vos réseaux sociaux, votre carte et vos horaires, un affichage adapté au téléphone, un site rapide, sécurisé et déclaré à Google, la mise en ligne et la remise de tous les accès.',
               'En option : galerie photos pour l’Essentiel et la Vitrine (150 €), formulaire détaillé pour un devis, une inscription ou une adhésion (190 €), page supplémentaire (250 €), prise de rendez-vous en ligne (290 €), avis Google (49 €), bouton de paiement ou de dons via HelloAsso, PayPal ou autre (90 €), paiement par carte intégré au site (590 €), version dans une autre langue (30 % du prix de la formule), série de retouches supplémentaire (90 €).',
-              'Vous pouvez changer de formule à tout moment en payant la différence. Un espace pour publier vous-même vos actualités ou une boutique en ligne se chiffrent sur devis.',
+              'Vous pouvez changer de formule à tout moment en payant la différence. Un espace pour publier vous-même vos actualités ou une boutique en ligne se chiffrent sur devis. Après la mise en ligne, la maintenance recommandée coûte 59 € par mois ou 590 € par an, hébergement et nom de domaine inclus.',
             ],
           },
           {
             title: 'Comment ça se passe',
             paragraphs: [
-              'On cadre le parcours ensemble, on le construit, on le met en ligne. Vous échangez avec la personne qui développe. Les 3 premières semaines de maintenance sont offertes.',
+              'On cadre le parcours ensemble, on le construit, on le met en ligne. Vous échangez avec la personne qui développe. Défauts corrigés sans frais pendant 3 mois après la mise en ligne.',
             ],
           },
         ],
@@ -697,7 +697,7 @@ export const fr = {
         title: 'Réservation et paiement en ligne',
         h1: 'Site internet avec réservation et paiement en ligne',
         seoDescription:
-          'Un site qui prend les réservations et les paiements, sans aller-retour par email. Parcours mobile, paiement sécurisé, et 3 semaines de maintenance offertes.',
+          'Un site qui prend les réservations et les paiements, sans aller-retour par email. Parcours mobile, paiement sécurisé, et défauts corrigés sans frais pendant 3 mois.',
         intro:
           'Vos clients veulent réserver et payer quand ils y pensent, pas après un échange d’emails. Le site devient le parcours, du choix jusqu’au paiement.',
         related: ['site-web'],
@@ -778,7 +778,7 @@ export const fr = {
             title: 'Ce qu’on garde, ce qu’on change',
             paragraphs: [
               'On part de votre activité d’aujourd’hui : ce que le visiteur doit comprendre, et l’action qu’il doit pouvoir faire. Le référencement est repris dans les titres et la structure, pour ne pas disparaître de Google au moment de la bascule.',
-              'Vous échangez avec la personne qui construit le nouveau site. Les 3 premières semaines de maintenance sont offertes après la mise en ligne.',
+              'Vous échangez avec la personne qui construit le nouveau site. Défauts corrigés sans frais pendant 3 mois après la mise en ligne.',
             ],
           },
         ],
@@ -833,7 +833,7 @@ export const fr = {
         title: 'Limoges',
         h1: 'Création de site internet à Limoges',
         seoDescription:
-          'Création de site internet, application métier et agent IA à Limoges. Adams, ingénieur basé en Haute-Vienne, conçoit la solution et la met en ligne. 3 semaines de maintenance offertes.',
+          'Création de site internet, application métier et agent IA à Limoges. Adams, ingénieur basé en Haute-Vienne, conçoit la solution et la met en ligne. Défauts corrigés sans frais pendant 3 mois.',
         intro:
           'Flow est à Limoges. Pour une activité de la Haute-Vienne qui doit être trouvée, qui veut prendre des réservations, ou dont le travail passe encore par les mails et les tableurs.',
         related: ['site-web', 'application-web', 'agents-ia'],
@@ -849,7 +849,7 @@ export const fr = {
             title: 'Ce qu’on construit sur place',
             paragraphs: [
               'Un site, une application métier, une plateforme, ou un agent IA branché sur vos outils. Rien n’est imposé quand votre façon de travailler ne rentre pas dans un modèle.',
-              'Adams est basé à Limoges. On peut se voir pour cadrer le besoin, puis le projet avance avec la personne qui le développe, jusqu’à la mise en ligne. Les 3 premières semaines de maintenance sont offertes.',
+              'Adams est basé à Limoges. On peut se voir pour cadrer le besoin, puis le projet avance avec la personne qui le développe, jusqu’à la mise en ligne. Défauts corrigés sans frais pendant 3 mois après la mise en ligne.',
             ],
           },
           {
@@ -878,7 +878,7 @@ export const fr = {
       },
       {
         q: 'Combien coûte un projet ?',
-        a: 'Tout commence par un diagnostic offert. Un site codé sur mesure coûte 790 € pour une page (jusqu’à 5 sections), 1 290 € pour trois pages et 1 890 € pour cinq pages avec une galerie, à prix fixe. Vos photos, vos réseaux sociaux, votre carte et la déclaration à Google sont inclus dans toutes les formules ; la galerie est en option à 150 € pour une ou trois pages. Vous pouvez changer de formule plus tard en payant la différence. Un projet plus large se chiffre par lots après le diagnostic, avec une démo avant de signer. Après la mise en ligne, les 3 premières semaines de maintenance sont offertes, puis elle coûte 49 € par mois, sans engagement : le site reste opérationnel et les modifications mineures sont comprises. L’hébergement et le nom de domaine sont des services tiers, ouverts à votre nom. Vous restez propriétaire de ce qui est construit.',
+        a: 'Tout commence par un diagnostic offert. Un site codé sur mesure coûte 790 € pour une page (jusqu’à 5 sections), 1 290 € pour trois pages et 1 890 € pour cinq pages avec une galerie, à prix fixe. Vos photos, vos réseaux sociaux, votre carte et la déclaration à Google sont inclus dans toutes les formules ; la galerie est en option à 150 € pour une ou trois pages. Vous pouvez changer de formule plus tard en payant la différence. Un projet plus large se chiffre par lots après le diagnostic, avec une démo avant de signer. Après la mise en ligne, deux choix : sans maintenance, les défauts de notre travail sont corrigés sans frais pendant 3 mois ; avec la maintenance, que nous recommandons, ils le sont sans limite de durée, pour 59 € par mois sans engagement ou 590 € par an, avec l’hébergement, le nom de domaine et les modifications mineures compris. Le nom de domaine est à votre nom. Vous restez propriétaire de ce qui est construit.',
       },
       {
         q: 'Combien coûte un agent IA ?',
@@ -910,7 +910,7 @@ export const fr = {
       },
       {
         q: 'Y a-t-il une maintenance après la mise en ligne ?',
-        a: 'Les 3 premières semaines de maintenance sont offertes. Ensuite, la maintenance coûte 49 € par mois, sans engagement : nous surveillons le site, appliquons les mises à jour de sécurité, corrigeons les erreurs et faisons vos modifications mineures. Les modifications majeures, comme une nouvelle page, font l’objet d’un devis.',
+        a: 'Vous avez deux choix. Sans maintenance, nous corrigeons sans frais tout défaut lié à notre travail pendant 3 mois ; le site continue de fonctionner, hébergé à votre nom. Avec la maintenance, que nous recommandons, à 59 € par mois sans engagement ou 590 € par an (2 mois offerts) : les défauts sont corrigés sans limite de durée, l’hébergement et le nom de domaine sont inclus, nous surveillons le site, faisons les sauvegardes, appliquons les mises à jour de sécurité et vos modifications mineures, et vous recevez un compte rendu chaque mois. Les modifications majeures, comme une nouvelle page, font l’objet d’un devis.',
       },
       {
         q: 'Je n’ai pas encore de textes ni de photos. Est-ce un problème ?',

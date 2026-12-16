@@ -18,7 +18,7 @@ export const en: Dictionary = {
     ],
     ogTitle: `${SITE.name} — Custom websites in Limoges`,
     ogDescription:
-      'Custom websites, apps and AI agents in Limoges. From the idea through to launch. 3 weeks of maintenance included.',
+      'Custom websites, apps and AI agents in Limoges. From the idea through to launch. Defects fixed free of charge for 3 months.',
   },
   nav: {
     cta: 'Free diagnosis',
@@ -123,13 +123,13 @@ export const en: Dictionary = {
         },
         {
           name: 'Maintenance',
-          price: '€49 / month',
+          price: '€59 / month',
           market: '',
-          detail: 'First 3 weeks free',
+          detail: 'or €590 / year, 2 months free',
           description: 'Site monitored and up to date, minor changes included. No commitment.',
         },
       ],
-      ownership: 'You own the site and your data. Hosting and the domain name are third-party services, opened in your name.',
+      ownership: 'You own the site, your data and your domain name. If you stop maintenance, we transfer everything to you.',
       cta: 'Book my free diagnosis',
     },
   },
@@ -155,7 +155,7 @@ export const en: Dictionary = {
           'Custom website design: showcase, online booking and payment, built to be found on Google. From the idea through to launch.',
         body: [
           'Your website should do more than present your activity: it should bring visitors to write to you, book or pay, without friction.',
-          'We frame the journey, then build it for you and put it online, at a fixed price. The first 3 weeks of maintenance are free.',
+          'We frame the journey, then build it for you and put it online, at a fixed price. Defects fixed free of charge for 3 months after launch.',
         ],
         sections: [
           {
@@ -177,13 +177,13 @@ export const en: Dictionary = {
               'Three fixed-price plans: Essential, €790 for one page (up to 5 sections); Showcase, €1,290 for three pages; Complete, €1,890 for five pages with a photo and video gallery.',
               'Included in every plan: a design made for you, your photos and videos in the pages, links to your social networks, your map and opening hours, a mobile-friendly layout, a fast and secure site submitted to Google, launch and handover of every access.',
               'Options: photo gallery for Essential and Showcase (€150), detailed form for a quote, registration or membership (€190), extra page (€250), online booking (€290), Google reviews (€49), payment or donation button via HelloAsso, PayPal or similar (€90), card payment built into the site (€590), version in another language (30% of the plan price), extra round of changes (€90).',
-              'You can change plan at any time by paying the difference. A space to publish your own news or an online shop is quoted separately.',
+              'You can change plan at any time by paying the difference. A space to publish your own news or an online shop is quoted separately. After launch, the recommended maintenance costs €59 per month or €590 per year, hosting and domain name included.',
             ],
           },
           {
             title: 'How it happens',
             paragraphs: [
-              'We frame the journey together, build it, and put it online. You talk to the person who develops it. The first 3 weeks of maintenance are free.',
+              'We frame the journey together, build it, and put it online. You talk to the person who develops it. Defects fixed free of charge for 3 months after launch.',
             ],
           },
         ],
@@ -687,7 +687,7 @@ export const en: Dictionary = {
         title: 'Online booking and payment',
         h1: 'A website with online booking and payment',
         seoDescription:
-          'A website that takes bookings and payments, without an email back-and-forth. A mobile journey, secure payment, and 3 weeks of maintenance included.',
+          'A website that takes bookings and payments, without an email back-and-forth. A mobile journey, secure payment, and defects fixed free of charge for 3 months.',
         intro:
           'Your customers want to book and pay when they think of it, not after an email thread. The website becomes the journey, from the choice through to payment.',
         related: ['site-web'],
@@ -768,7 +768,7 @@ export const en: Dictionary = {
             title: 'What we keep, what we change',
             paragraphs: [
               'We start from your activity today: what the visitor must understand, and the action they must be able to take. Search is carried into the titles and the structure, so you do not disappear from Google at the switch.',
-              'You talk to the person who builds the new website. The first 3 weeks of maintenance are free after launch.',
+              'You talk to the person who builds the new website. Defects fixed free of charge for 3 months after launch.',
             ],
           },
         ],
@@ -823,7 +823,7 @@ export const en: Dictionary = {
         title: 'Limoges',
         h1: 'Custom website design in Limoges',
         seoDescription:
-          'Custom websites, business apps and AI agents in Limoges. Adams, an engineer based in Haute-Vienne, designs the solution and puts it online. 3 weeks of maintenance included.',
+          'Custom websites, business apps and AI agents in Limoges. Adams, an engineer based in Haute-Vienne, designs the solution and puts it online. Defects fixed free of charge for 3 months.',
         intro:
           'Flow is in Limoges. For a business in Haute-Vienne that needs to be found, wants to take bookings, or still runs its work through email and spreadsheets.',
         related: ['site-web', 'application-web', 'agents-ia'],
@@ -839,7 +839,7 @@ export const en: Dictionary = {
             title: 'What we build locally',
             paragraphs: [
               'A website, a business app, a platform, or an AI agent connected to your tools. Nothing is imposed when the way you work does not fit a template.',
-              'Adams is based in Limoges. We can meet to frame the need, then the project moves forward with the person who builds it, through to launch. The first 3 weeks of maintenance are free.',
+              'Adams is based in Limoges. We can meet to frame the need, then the project moves forward with the person who builds it, through to launch. Defects fixed free of charge for 3 months after launch.',
             ],
           },
           {
@@ -867,7 +867,7 @@ export const en: Dictionary = {
       },
       {
         q: 'How much does a project cost?',
-        a: 'Everything starts with a free diagnosis. A custom-coded website costs €790 for one page (up to 5 sections), €1,290 for three pages and €1,890 for five pages with a gallery, at a fixed price. Your photos, social networks, map and Google submission are included in every plan; the gallery is a €150 option for one or three pages. You can change plan later by paying the difference. A larger project is quoted in stages after the diagnosis, with a demo before you sign. After launch, the first 3 weeks of maintenance are free, then it costs €49 per month, no commitment: the site stays up and running and minor changes are included. Hosting and the domain name are third-party services, opened in your name. You own what is built.',
+        a: 'Everything starts with a free diagnosis. A custom-coded website costs €790 for one page (up to 5 sections), €1,290 for three pages and €1,890 for five pages with a gallery, at a fixed price. Your photos, social networks, map and Google submission are included in every plan; the gallery is a €150 option for one or three pages. You can change plan later by paying the difference. A larger project is quoted in stages after the diagnosis, with a demo before you sign. After launch, two choices: without maintenance, defects in our work are fixed free of charge for 3 months; with maintenance, which we recommend, they are fixed with no time limit, for €59 per month with no commitment or €590 per year, with hosting, the domain name and minor changes included. The domain name is in your name. You own what is built.',
       },
       {
         q: 'How much does an AI agent cost?',
@@ -899,7 +899,7 @@ export const en: Dictionary = {
       },
       {
         q: 'Is there maintenance after launch?',
-        a: 'The first 3 weeks of maintenance are free. After that, maintenance costs €49 per month, no commitment: we monitor the site, apply security updates, fix errors and make your minor changes. Major changes, such as a new page, are quoted separately.',
+        a: 'You have two choices. Without maintenance, we fix any defect caused by our work at no cost for 3 months; the site keeps working, hosted in your name. With maintenance, which we recommend, at €59 per month with no commitment or €590 per year (2 months free): defects are fixed with no time limit, hosting and the domain name are included, we monitor the site, run backups, apply security updates and make your minor changes, and you get a report every month. Major changes, such as a new page, are quoted separately.',
       },
       {
         q: 'I don’t have texts or photos yet. Is that a problem?',
