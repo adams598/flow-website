@@ -181,9 +181,9 @@ export const fr = {
           {
             title: 'Formules et prix',
             paragraphs: [
-              'Trois formules à prix fixe : Essentiel, 790 € pour une page ; Vitrine, 1 290 € pour trois pages ; Complet, 1 890 € pour cinq pages avec une galerie photos et vidéos.',
+              'Trois formules à prix fixe : Essentiel, 790 € pour une page (jusqu’à 5 sections) ; Vitrine, 1 290 € pour trois pages ; Complet, 1 890 € pour cinq pages avec une galerie photos et vidéos.',
               'Inclus dans toutes les formules : un design créé pour vous, vos photos et vidéos dans les pages, les liens vers vos réseaux sociaux, votre carte et vos horaires, un affichage adapté au téléphone, un site rapide, sécurisé et déclaré à Google, la mise en ligne et la remise de tous les accès.',
-              'En option : galerie photos pour l’Essentiel et la Vitrine (150 €), demande de devis en ligne (190 €), page supplémentaire (190 €), prise de rendez-vous en ligne (290 €), avis Google (49 €), paiement ou dons en ligne (590 €), version dans une autre langue (30 % du prix de la formule), série de retouches supplémentaire (90 €).',
+              'En option : galerie photos pour l’Essentiel et la Vitrine (150 €), formulaire détaillé pour un devis, une inscription ou une adhésion (190 €), page supplémentaire (250 €), prise de rendez-vous en ligne (290 €), avis Google (49 €), bouton de paiement ou de dons via HelloAsso, PayPal ou autre (90 €), paiement par carte intégré au site (590 €), version dans une autre langue (30 % du prix de la formule), série de retouches supplémentaire (90 €).',
               'Vous pouvez changer de formule à tout moment en payant la différence. Un espace pour publier vous-même vos actualités ou une boutique en ligne se chiffrent sur devis.',
             ],
           },
@@ -878,7 +878,7 @@ export const fr = {
       },
       {
         q: 'Combien coûte un projet ?',
-        a: 'Tout commence par un diagnostic offert. Un site codé sur mesure coûte 790 € pour une page, 1 290 € pour trois pages et 1 890 € pour cinq pages avec une galerie, à prix fixe. Vos photos, vos réseaux sociaux, votre carte et la déclaration à Google sont inclus dans toutes les formules ; la galerie est en option à 150 € pour une ou trois pages. Vous pouvez changer de formule plus tard en payant la différence. Un projet plus large se chiffre par lots après le diagnostic, avec une démo avant de signer. Après la mise en ligne, les 3 premières semaines de maintenance sont offertes, puis elle coûte 49 € par mois, sans engagement : le site reste opérationnel et les modifications mineures sont comprises. L’hébergement et le nom de domaine sont des services tiers, ouverts à votre nom. Vous restez propriétaire de ce qui est construit.',
+        a: 'Tout commence par un diagnostic offert. Un site codé sur mesure coûte 790 € pour une page (jusqu’à 5 sections), 1 290 € pour trois pages et 1 890 € pour cinq pages avec une galerie, à prix fixe. Vos photos, vos réseaux sociaux, votre carte et la déclaration à Google sont inclus dans toutes les formules ; la galerie est en option à 150 € pour une ou trois pages. Vous pouvez changer de formule plus tard en payant la différence. Un projet plus large se chiffre par lots après le diagnostic, avec une démo avant de signer. Après la mise en ligne, les 3 premières semaines de maintenance sont offertes, puis elle coûte 49 € par mois, sans engagement : le site reste opérationnel et les modifications mineures sont comprises. L’hébergement et le nom de domaine sont des services tiers, ouverts à votre nom. Vous restez propriétaire de ce qui est construit.',
       },
       {
         q: 'Combien coûte un agent IA ?',

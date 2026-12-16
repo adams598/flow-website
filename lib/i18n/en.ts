@@ -174,9 +174,9 @@ export const en: Dictionary = {
           {
             title: 'Plans and prices',
             paragraphs: [
-              'Three fixed-price plans: Essential, €790 for one page; Showcase, €1,290 for three pages; Complete, €1,890 for five pages with a photo and video gallery.',
+              'Three fixed-price plans: Essential, €790 for one page (up to 5 sections); Showcase, €1,290 for three pages; Complete, €1,890 for five pages with a photo and video gallery.',
               'Included in every plan: a design made for you, your photos and videos in the pages, links to your social networks, your map and opening hours, a mobile-friendly layout, a fast and secure site submitted to Google, launch and handover of every access.',
-              'Options: photo gallery for Essential and Showcase (€150), online quote request (€190), extra page (€190), online booking (€290), Google reviews (€49), online payments or donations (€590), version in another language (30% of the plan price), extra round of changes (€90).',
+              'Options: photo gallery for Essential and Showcase (€150), detailed form for a quote, registration or membership (€190), extra page (€250), online booking (€290), Google reviews (€49), payment or donation button via HelloAsso, PayPal or similar (€90), card payment built into the site (€590), version in another language (30% of the plan price), extra round of changes (€90).',
               'You can change plan at any time by paying the difference. A space to publish your own news or an online shop is quoted separately.',
             ],
           },
@@ -867,7 +867,7 @@ export const en: Dictionary = {
       },
       {
         q: 'How much does a project cost?',
-        a: 'Everything starts with a free diagnosis. A custom-coded website costs €790 for one page, €1,290 for three pages and €1,890 for five pages with a gallery, at a fixed price. Your photos, social networks, map and Google submission are included in every plan; the gallery is a €150 option for one or three pages. You can change plan later by paying the difference. A larger project is quoted in stages after the diagnosis, with a demo before you sign. After launch, the first 3 weeks of maintenance are free, then it costs €49 per month, no commitment: the site stays up and running and minor changes are included. Hosting and the domain name are third-party services, opened in your name. You own what is built.',
+        a: 'Everything starts with a free diagnosis. A custom-coded website costs €790 for one page (up to 5 sections), €1,290 for three pages and €1,890 for five pages with a gallery, at a fixed price. Your photos, social networks, map and Google submission are included in every plan; the gallery is a €150 option for one or three pages. You can change plan later by paying the difference. A larger project is quoted in stages after the diagnosis, with a demo before you sign. After launch, the first 3 weeks of maintenance are free, then it costs €49 per month, no commitment: the site stays up and running and minor changes are included. Hosting and the domain name are third-party services, opened in your name. You own what is built.',
       },
       {
         q: 'How much does an AI agent cost?',
